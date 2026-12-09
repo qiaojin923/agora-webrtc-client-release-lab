@@ -10,6 +10,10 @@
     "next"
   ],
   "packages": [
+    "agora-extension-beauty-effect",
+    "agora-extension-virtual-background",
+    "agora-extension-ai-denoiser",
+    "agora-wechat-mini-game-rtc-sdk",
     "agora-qiaojin-release-lab"
   ]
 }

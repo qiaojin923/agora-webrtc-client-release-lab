@@ -1,0 +1,41 @@
+{
+  "id": "virtual-background",
+  "name": "agora-extension-virtual-background",
+  "cdnFilename": "agora-extension-virtual-background-{version}.tgz",
+  "allowedDistTags": [
+    "latest",
+    "special",
+    "beta",
+    "next"
+  ],
+  "requiredFiles": [
+    "package.json",
+    "README.md",
+    "agora-extension-virtual-background.js",
+    "index.d.ts",
+    "index_cn.d.ts",
+    "index_en.d.ts",
+    "LISENCE"
+  ],
+  "allowedFiles": [
+    "package.json",
+    "README.md",
+    "agora-extension-virtual-background.js",
+    "index.d.ts",
+    "index_cn.d.ts",
+    "index_en.d.ts",
+    "LISENCE",
+    "LICENSE",
+    "LICENSE.md",
+    "external/*.wasm"
+  ],
+  "entrypoints": {
+    "main": "agora-extension-virtual-background.js",
+    "typings": "index.d.ts"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "agora-rtc-sdk-ng": ">=4.15.0"
+  },
+  "optionalDependencies": {}
+}
