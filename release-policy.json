@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "repository": "AgoraIO/agora-webrtc-client-release",
+  "repository": "qiaojin923/agora-webrtc-client-release-lab",
   "branch": "main",
   "workflow": "publish.yml",
   "registry": "https://registry.npmjs.org/",
