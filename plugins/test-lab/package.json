@@ -1,0 +1,8 @@
+{
+  "name": "agora-qiaojin-release-lab",
+  "version": "0.1.0",
+  "description": "Test package for Agora npm OIDC release rehearsal",
+  "main": "index.js",
+  "repository": {"type":"git","url":"git+https://github.com/qiaojin923/agora-webrtc-client-release-lab.git","directory":"plugins/test-lab"},
+  "publishConfig": {"access":"public","registry":"https://registry.npmjs.org/","provenance":false}
+}
