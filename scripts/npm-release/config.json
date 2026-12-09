@@ -14,6 +14,8 @@
     "agora-extension-virtual-background",
     "agora-extension-ai-denoiser",
     "agora-wechat-mini-game-rtc-sdk",
-    "qiaojin-oidc-lab-sdk"
+    "qiaojin-oidc-lab-sdk",
+    "qiaojin-release-test",
+    "@qiaojin/oidc-lab-core"
   ]
 }
