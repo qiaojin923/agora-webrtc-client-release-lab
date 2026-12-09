@@ -31,7 +31,7 @@ export function profiles() {
     const required = ['id', 'name', 'cdnFilename', 'allowedDistTags', 'requiredFiles', 'allowedFiles', 'entrypoints', 'dependencies', 'peerDependencies', 'optionalDependencies'];
     check(required.every(key => Object.hasOwn(value, key)) && Object.keys(value).every(key => required.includes(key) || key === 'packageType'), `Invalid release profile: ${name}`);
     check(value.id === name.slice(0, -5) && /^[a-z][a-z0-9-]{0,63}$/.test(value.id), 'Invalid profile id');
-    check(config.packages.includes(value.name) && /^agora-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value.name), `Package not approved: ${value.name}`);
+    check(config.packages.includes(value.name) && /^(?:agora|qiaojin)-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value.name), `Package not approved: ${value.name}`);
     check(/^[a-z0-9-]+-\{version\}\.tgz$/.test(value.cdnFilename), 'Invalid tgz filename policy');
     check(Array.isArray(value.allowedDistTags) && value.allowedDistTags.length > 0 && value.allowedDistTags.every(tag => config.distTags.includes(tag)), `Invalid dist-tags: ${value.name}`);
     for (const key of ['requiredFiles', 'allowedFiles']) {

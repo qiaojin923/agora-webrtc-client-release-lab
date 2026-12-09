@@ -1,0 +1,12 @@
+{
+  "id": "qiaojin-oidc-lab-sdk",
+  "name": "qiaojin-oidc-lab-sdk",
+  "cdnFilename": "qiaojin-oidc-lab-sdk-{version}.tgz",
+  "allowedDistTags": ["latest", "special", "beta", "next"],
+  "requiredFiles": ["package.json", "README.md", "LICENSE", "index.js"],
+  "allowedFiles": ["package.json", "README.md", "LICENSE", "index.js"],
+  "entrypoints": {"main": "index.js"},
+  "dependencies": {},
+  "peerDependencies": {},
+  "optionalDependencies": {}
+}
