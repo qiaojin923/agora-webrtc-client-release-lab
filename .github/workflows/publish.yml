@@ -44,7 +44,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-          package-manager-cache: false
       - run: npm install --global npm@12.2.3 --ignore-scripts --registry=https://registry.npmjs.org/
       - run: npm ci --prefix scripts/npm-release --ignore-scripts --registry=https://registry.npmjs.org/
       - run: npm test --prefix scripts/npm-release
@@ -62,7 +61,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-          package-manager-cache: false
       - run: npm install --global npm@12.2.3 --ignore-scripts --registry=https://registry.npmjs.org/
       - run: npm ci --prefix scripts/npm-release --ignore-scripts --registry=https://registry.npmjs.org/
       - name: Review assets before approval
@@ -93,7 +91,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-          package-manager-cache: false
       - run: npm install --global npm@12.2.3 --ignore-scripts --registry=https://registry.npmjs.org/
       - run: npm ci --prefix scripts/npm-release --ignore-scripts --registry=https://registry.npmjs.org/
       - name: Publish exact release assets through npm OIDC
