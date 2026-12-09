@@ -1,0 +1,13 @@
+{
+  "repository": "AgoraIO/agora-webrtc-client-release",
+  "registry": "https://registry.npmjs.org/",
+  "workflow": "publish.yml",
+  "releaseBranch": "main",
+  "distTags": ["latest", "special", "beta", "next"],
+  "packages": [
+    "agora-extension-beauty-effect",
+    "agora-extension-virtual-background",
+    "agora-extension-ai-denoiser",
+    "agora-wechat-mini-game-rtc-sdk"
+  ]
+}

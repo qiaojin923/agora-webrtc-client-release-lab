@@ -1,0 +1,35 @@
+{
+  "id": "wechat-mini-game",
+  "name": "agora-wechat-mini-game-rtc-sdk",
+  "cdnFilename": "agora-wechat-mini-game-rtc-sdk-{version}.tgz",
+  "allowedDistTags": [
+    "latest",
+    "special",
+    "beta",
+    "next"
+  ],
+  "requiredFiles": [
+    "package.json",
+    "README.md",
+    "LICENSE",
+    "rtc-sdk.min.js",
+    "rtc-wasm.min.js",
+    "rtc_audio.wasm.br"
+  ],
+  "allowedFiles": [
+    "package.json",
+    "README.md",
+    "LICENSE",
+    "rtc-sdk.min.js",
+    "rtc-wasm.min.js",
+    "rtc_audio.wasm.br"
+  ],
+  "entrypoints": {
+    "main": "rtc-sdk.min.js",
+    "miniprogram": "rtc-sdk.min.js"
+  },
+  "packageType": "module",
+  "dependencies": {},
+  "peerDependencies": {},
+  "optionalDependencies": {}
+}

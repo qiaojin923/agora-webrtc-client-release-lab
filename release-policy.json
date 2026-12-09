@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "repository": "AgoraIO/agora-webrtc-client-release",
+  "branch": "main",
+  "workflow": "publish.yml",
+  "registry": "https://registry.npmjs.org/",
+  "provenance": false,
+  "cdnOrigin": "https://download.agora.io",
+  "cdnPath": "/sdk/release/",
+  "nodeMajor": 24,
+  "npmVersion": "12.2.3",
+  "maxTgzBytes": 134217728,
+  "maxUnpackedBytes": 268435456,
+  "maxFiles": 4096
+}
